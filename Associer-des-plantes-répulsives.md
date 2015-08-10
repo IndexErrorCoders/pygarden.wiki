@@ -1,6 +1,4 @@
-# Associer des plantes répulsives
-
-## Les plantes aromatiques : 
+# Les plantes aromatiques : 
 
 Les aromatiques ont toutes un pouvoir répulsif sur les nuisibles. Entre autre intérêt, leurs racines diffusent des substances repoussantes pour les nématodes (nuisibles notamment aux tomates). Le thym est aussi réputé pour éloigner les limaces. Les seules exceptions, le fenouil et l’absinthe sont à utiliser à l’extérieur de la zone potagère. Car elles ont toutefois une action repoussante sur la piéride du chou.
 
